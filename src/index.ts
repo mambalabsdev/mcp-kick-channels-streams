@@ -214,7 +214,7 @@ server.registerTool(
       "Read public Kick.com data. For each channel name or link: followers, verified mark, bio, social links, recent categories, and live status, with optional past broadcasts and clips. Also searches channels by word and reads the live directory, most viewers first, filtered by category and language.",
     annotations: {
       title: "Get Kick channels, streams, and clips",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
