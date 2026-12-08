@@ -1,0 +1,25 @@
+{
+  "name": "mcp-kick-channels-streams",
+  "version": "1.0.4",
+  "description": "MCP server for Kick Channels, Streams, and Clips: Kick.com channels, live streams, past broadcasts, and clips.",
+  "mcpServers": {
+    "mcp-kick-channels-streams": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-kick-channels-streams"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
