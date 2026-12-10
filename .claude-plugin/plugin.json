@@ -1,0 +1,51 @@
+{
+  "name": "mamba-kick-channels-streams",
+  "displayName": "Kick Channels, Streams, and Clips",
+  "version": "1.0.4",
+  "description": "MCP server for Kick Channels, Streams, and Clips: Kick.com channels, live streams, past broadcasts, and clips.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/kick-channels-streams",
+  "repository": "https://github.com/mambalabsdev/mcp-kick-channels-streams",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "kick",
+    "kick-com",
+    "live-streaming",
+    "streamers",
+    "clips",
+    "vods",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/kick-channels-streams",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-kick-channels-streams/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-kick-channels-streams": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-kick-channels-streams@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
