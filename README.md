@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Kick Channels, Streams, and Clips actor on Apif
 
 ## What it does
 
-Takes Kick channel names, links, or search words and returns one row per channel with followers, socials, and live status, with optional past broadcasts and clips, and can list streams live now by category and language.
+Takes Kick channel names, links, or search words and returns one row per channel with followers, follower gain per day of channel age (`followers_per_day`), socials, and live status, with optional past broadcasts and clips, and can list streams live now by category and language.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Get Kick channels, streams, and clips",
     description:
-      "Read public Kick.com data. For each channel name or link: followers, verified mark, bio, social links, recent categories, and live status, with optional past broadcasts and clips. Also searches channels by word and reads the live directory, most viewers first, filtered by category and language.",
+      "Read public Kick.com data. For each channel name or link: followers, followers_per_day and channel_age_days, verified mark, bio, social links with a count, recent categories, and live status, with optional past broadcasts and clips. Also searches channels by word and reads the live directory, most viewers first, filtered by category and language.",
     annotations: {
       title: "Get Kick channels, streams, and clips",
       readOnlyHint: false,
