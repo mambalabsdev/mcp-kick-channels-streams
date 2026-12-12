@@ -1,7 +1,7 @@
 {
   "name": "mamba-kick-channels-streams",
   "displayName": "Kick Channels, Streams, and Clips",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Kick Channels, Streams, and Clips: Kick.com channels, live streams, past broadcasts, and clips.",
   "author": {
     "name": "Mamba Labs",
@@ -41,7 +41,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-kick-channels-streams@1.0.4"
+        "@mambalabsdev/mcp-kick-channels-streams@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"

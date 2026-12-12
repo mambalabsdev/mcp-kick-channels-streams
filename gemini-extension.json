@@ -1,6 +1,6 @@
 {
   "name": "mcp-kick-channels-streams",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for Kick Channels, Streams, and Clips: Kick.com channels, live streams, past broadcasts, and clips.",
   "mcpServers": {
     "mcp-kick-channels-streams": {
